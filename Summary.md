@@ -17,6 +17,8 @@
 ---
 ## Have you achieved what you planned for the first semester?
 ---
+Our plan for the second semester
+---
 
 ## Customer Information
 
