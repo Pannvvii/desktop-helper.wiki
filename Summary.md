@@ -1,19 +1,20 @@
 # Desktop Task Aid Wiki
 
-## Project Outline
+## Project Summary
 
-Desktop Task Aid is a productivity application designed to support users with ADHD or other attention disorders. It provides interactive desktop-based reminders and visual cues to help users manage tasks and deadlines more effectively. The application integrates with calendar systems and uses an on-screen helper to draw attention to upcoming tasks.
+
 
 ---
 
-## Team Members and Their Roles
+## Team Member Contributions
 
-| Name            | Student Number | Email                  | Role                       |
-|-----------------|----------------|------------------------|----------------------------|
-| Pierre Allard   | 300102131      | palla036@uottawa.ca    |  |
-| Taha Talha      | 300264187      | ttalh092@uottawa.ca    |  |
-| Yassine Chaouch | 300219230      | ychao035@uottawa.ca    |  |
+| Team Member      | Contributions                                                                 |Estimated Hours|
+|------------------|-------------------------------------------------------------------------------|------|
+| Pierre Allard    | Visual helper design (mouse-following), Visual Studio project setup           |      |
+| Taha Talha       | Backend logic, calendar API research, data storage (JSON), Wiki documentation |      |
+| Yassine Chaouch  | UI layout design, task management logic, UI interaction features              |      |
 
+---
 ---
 
 ## Customer Information
