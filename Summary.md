@@ -1,4 +1,4 @@
-### SUMMARY
+### Summary
 
 How each member contributed (a table works). 
 
