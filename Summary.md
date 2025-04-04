@@ -8,11 +8,11 @@
 
 ## Team Member Contributions
 
-| Team Member      | Contributions                                                                 |Estimated Hours|
+| Team Member      | Contributions                                                                 |Estimated Hours Per Week|
 |------------------|-------------------------------------------------------------------------------|------|
-| Pierre Allard    | Visual helper design (mouse-following), Visual Studio project setup           | 40hrs    |
-| Taha Talha       | Backend logic, data storage (JSON)                                            | 36hrs    |
-| Yassine Chaouch  | UI layout design, UI interaction features                                     | 37hrs    |
+| Pierre Allard    | Visual helper design (mouse-following), Visual Studio project setup           | 7hrs    |
+| Taha Talha       | Backend logic, data storage (JSON)                                            | 6hrs    |
+| Yassine Chaouch  | UI layout design, UI interaction features                                     | 6hrs    |
 
 
 ---
