@@ -15,6 +15,7 @@
 | Yassine Chaouch  | UI layout design, UI interaction features              |      |
 
 ---
+## Have you achieved what you planned for the first semester?
 ---
 
 ## Customer Information
