@@ -34,5 +34,5 @@ In the second semester, we aim to complete the remaining core features and signi
 - Finalize the **UI improvements**, including consistent design and responsiveness
 - Complete the **settings panel**, allowing users to control notification behavior and visual styles
 - Implement the **task timer/reminder feature** for deadline-driven alerts
-- Add and test **calendar integration**, beginning with Google Calendar and falling back to Windows Calendar if needed
+- Add and test **calendar integration**, beginning with Google Calendar 
 
