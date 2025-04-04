@@ -1,6 +1,4 @@
-Welcome to the desktop-helper wiki!
-
-A summary wiki page explaining: 
+### SUMMARY
 
 How each member contributed (a table works). 
 
