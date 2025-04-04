@@ -10,7 +10,7 @@ Desktop Task Aid is a productivity application designed to support users with AD
 
 | Name            | Student Number | Email                  | Role                       |
 |-----------------|----------------|------------------------|----------------------------|
-| Pierre Allard   | 300102131      | palla036@uottawa.ca    | |
+| Pierre Allard   | 300102131      | palla036@uottawa.ca    |  |
 | Taha Talha      | 300264187      | ttalh092@uottawa.ca    |  |
 | Yassine Chaouch | 300219230      | ychao035@uottawa.ca    |  |
 
