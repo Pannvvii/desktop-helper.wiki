@@ -1,4 +1,4 @@
-## Meeting Notes
+## TA Meetings
 
 ### TA Meeting 1:
 January 24th
@@ -9,6 +9,8 @@ Described the project to the TA and got the concept approved.
 March 2nd
 
 Showed Progress on code. TAs mentioned the code needing to be better commented.
+
+## Team Meetings
 
 ### Team Meeting 1:
 January 20th
@@ -35,6 +37,13 @@ Discussed what would be shown to the client and whether each member had complete
 March 21st
 
 Created the Presentation and went over code progress for final showcase.
+
+### Team Meeting 5:
+April 4th
+
+Created Wiki for project information.
+
+## Client Meetings
 
 ### Client Meeting No. 1:
 January 27th
