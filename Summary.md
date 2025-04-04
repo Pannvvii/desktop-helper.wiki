@@ -14,6 +14,13 @@
 | Taha Talha       | Backend logic, data storage (JSON)                                            | 36hrs    |
 | Yassine Chaouch  | UI layout design, UI interaction features                                     | 37hrs    |
 
+
+---
+## Issues Considered and Resolved
+
+- Data Persistence Consistency: Saving and loading task data to and from local JSON files had to be handled carefully to prevent duplication or data loss.
+- Mouse-Following Helper Overlap: Keeping the visual helper consistently on top of other windows without interrupting the user experience involved managing window layering and focus issues in WPF.
+
 ---
 ## First Semester Progress
 
