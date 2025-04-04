@@ -1,13 +1,5 @@
-### Summary
+# Desktop Task Aid Wiki
 
-How each member contributed (a table works). 
+## Project Outline
 
-Summary of issues you have had to consider and resolve 
-
-Estimated time spent by each team member. Create a table and put individual contributions and time spent. 
-
-A list of all documents produced in the Wiki (with links). 
-
-Have you achieved what you planned for the first semester? 
-
-What is your plan for the second semester (one paragraph). 
+Desktop Task Aid is a productivity application designed to support users with ADHD or other attention disorders. It provides interactive desktop-based reminders and visual cues to help users manage tasks and deadlines more effectively. The application integrates with calendar systems and uses an on-screen helper to draw attention to upcoming tasks.
