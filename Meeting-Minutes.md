@@ -1,7 +1,40 @@
 ## Meeting Notes
 
-### 
+### TA Meeting 1:
+January 24th
 
+Described the project to the TA and got the concept approved.
+
+### TA Meeting 2:
+March 2nd
+
+Showed Progress on code. TAs mentioned the code needing to be better commented.
+
+### Team Meeting 1:
+January 20th
+
+Discussed what languages and development tools could be used and what should be shown to the client as an initial plan.
+
+### Team Meeting 2:
+January 30th
+
+Created a plan and wrote it out on Jira for feature deliverables
+
+### Team Meeting 3:
+February 10th
+
+Shared mock UI ideas and concepts for what features should be placed where and what they should look like to aid with UI development.
+
+### Team Meeting 4:
+February 28th
+
+Discussed what would be shown to the client and whether each member had completed the goals set in the Jira outline. Everything was ready to be shown.
+
+
+### Team Meeting 5:
+March 21st
+
+Created the Presentation and went over code progress for final showcase.
 
 ### Client Meeting No. 1:
 January 27th
