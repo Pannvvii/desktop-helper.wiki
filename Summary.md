@@ -12,7 +12,7 @@
 |------------------|-------------------------------------------------------------------------------|------|
 | Pierre Allard    | Visual helper design (mouse-following), Visual Studio project setup           |      |
 | Taha Talha       | Backend logic, data storage (JSON)                                            |      |
-| Yassine Chaouch  | UI layout design, task management logic, UI interaction features              |      |
+| Yassine Chaouch  | UI layout design, UI interaction features              |      |
 
 ---
 ---
