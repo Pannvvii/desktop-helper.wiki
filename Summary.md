@@ -10,18 +10,19 @@
 
 | Team Member      | Contributions                                                                 |Estimated Hours|
 |------------------|-------------------------------------------------------------------------------|------|
-| Pierre Allard    | Visual helper design (mouse-following), Visual Studio project setup           |      |
-| Taha Talha       | Backend logic, data storage (JSON)                                            |      |
-| Yassine Chaouch  | UI layout design, UI interaction features              |      |
+| Pierre Allard    | Visual helper design (mouse-following), Visual Studio project setup           | 40hrs    |
+| Taha Talha       | Backend logic, data storage (JSON)                                            | 36hrs    |
+| Yassine Chaouch  | UI layout design, UI interaction features                                     | 37hrs    |
 
 ---
-## Have you achieved what you planned for the first semester?
----
-Our plan for the second semester
----
+## First Semester Progress
 
-## Customer Information
+We achieved approximately **30% completion** of the core features. This includes:
+- A working prototype of the desktop application
+- A task list with local JSON storage 
+- A basic visual helper that follows the mouse
+- Initial UI layout and settings panel
 
-- Name: Lance Nickel  
-- Email: lance@lanickel.com  
-- Affiliation: WordPress Technician, Freshy Sites
+Our goals for semester one were **all done**, with solid technical proof of concept demonstrated and essential project infrastructure in place.
+
+---
