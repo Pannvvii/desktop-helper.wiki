@@ -18,7 +18,7 @@ Desktop Task Aid is a productivity application designed to support users with AD
 ## Issues Considered and Resolved
 
 - Data Persistence Consistency: Saving and loading task data to and from local JSON files had to be handled carefully to prevent duplication or data loss.
-- Mouse-Following Helper Overlap: Keeping the visual helper consistently on top of other windows without interrupting the user experience involved managing window layering and focus issues in WPF.
+- Mouse-Following Helper Overlap: Keeping the visual helper consistently on top of other windows without interrupting the user experience involved managing window layering and focus issues in WPF. Additionally, having a window overlay the entire screen while transparent, and keying out the background of a .png file gave many difficulties. Using the wrong method of transparency or image drawing would result in static images and screens covered in black.
 
 ---
 ## First Semester Progress
