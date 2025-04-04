@@ -29,10 +29,6 @@ Our goals for semester one were **all done**, with solid technical proof of conc
 
 ## Plan for the Second Semester
 
-In the second semester, we aim to complete the remaining core features and significantly polish the user experience. Specifically, we will:
-- Enhance the **mouse-following visual helper** to include more interactive behavior and smoother animations
-- Finalize the **UI improvements**, including consistent design and responsiveness
-- Complete the **settings panel**, allowing users to control notification behavior and visual styles
-- Implement the **task timer/reminder feature** for deadline-driven alerts
-- Add and test **calendar integration**, beginning with Google Calendar 
+In the second semester, we plan to complete the remaining core features and polish the overall user experience. This includes improving the UI for better accessibility and visual consistency, finalizing the settings panel to allow user customization, and completing the timer/reminder functionality to alert users of approaching deadlines. The mouse-following visual helper will be enhanced with smoother animations and more engaging behavior, and the calendar integration will be finalized—starting with Google Calendar and falling back to Windows Calendar if needed.
+
 
