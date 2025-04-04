@@ -26,3 +26,13 @@ We achieved approximately **30% completion** of the core features. This includes
 Our goals for semester one were **all done**, with solid technical proof of concept demonstrated and essential project infrastructure in place.
 
 ---
+
+## Plan for the Second Semester
+
+In the second semester, we aim to complete the remaining core features and significantly polish the user experience. Specifically, we will:
+- Enhance the **mouse-following visual helper** to include more interactive behavior and smoother animations
+- Finalize the **UI improvements**, including consistent design and responsiveness
+- Complete the **settings panel**, allowing users to control notification behavior and visual styles
+- Implement the **task timer/reminder feature** for deadline-driven alerts
+- Add and test **calendar integration**, beginning with Google Calendar and falling back to Windows Calendar if needed
+
