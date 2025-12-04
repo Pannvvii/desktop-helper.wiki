@@ -32,7 +32,6 @@ February 28th
 
 Discussed what would be shown to the client and whether each member had completed the goals set in the Jira outline. Everything was ready to be shown.
 
-
 ### Team Meeting 5:
 March 21st
 
@@ -42,6 +41,36 @@ Created the Presentation and went over code progress for final showcase.
 April 4th
 
 Created Wiki for project information.
+
+### Team Meeting 6:
+September 20th
+
+Met after summer break to establish what needed to be done for the coming semester and go over Jira planning.
+
+### Team Meeting 7:
+October 20th
+
+Met before showing client October deliverable to integrate and start testing.
+
+### Team Meeting 8:
+November 1st
+
+Team discussed what the priority was for the final deliverables and what they would contain
+
+### Team Meeting 9:
+November 21st
+
+The team discussed what has been completed for the final deliverable. The team is slightly behind schedule, however this is accounted for in planning as the functional deliverable is not to be submitted until early December. Decide to begin testing the parts that are functional and start work on presentation.
+
+### Team Meeting 10:
+December 1st
+
+Discussed and agreed that the project was in a mostly final state, and resolved to fix the few remaining bugs before the client deliverable.
+
+### Team Meeting 11:
+December 4th
+
+Discussed the final project edits and documentation completeness
 
 ## Client Meetings
 
