@@ -19,6 +19,7 @@ Desktop Task Aid is a productivity application designed to support users with AD
 
 - Data Persistence Consistency: Saving and loading task data to and from local JSON files had to be handled carefully to prevent duplication or data loss.
 - Mouse-Following Helper Overlap: Keeping the visual helper consistently on top of other windows without interrupting the user experience involved managing window layering and focus issues in WPF. Additionally, having a window overlay the entire screen while transparent, and keying out the background of a .png file gave many difficulties. Using the wrong method of transparency or image drawing would result in static images and screens covered in black.
+- Midnight task reminders: When tasks were due just past midnight, since it was a new day the helper would not remind of them being due in an hour or 10 minutes. This was solved by reworking reminder logic to scan for the next day within the longer reminder window (1 hour) in addition to current day.
 
 ---
 ## First Semester Progress
@@ -33,8 +34,15 @@ Our goals for semester one were **all done**, with solid technical proof of conc
 
 ---
 
-## Plan for the Second Semester
+## Second Semester Progress
 
-In the second semester, we plan to complete the remaining core features and polish the overall user experience. This includes improving the UI for better accessibility and visual consistency, finalizing the settings panel to allow user customization, and completing the timer functionality to alert users of approaching deadlines. The mouse-following visual helper will be enhanced with smoother animations and more engaging behavior, and the calendar integration will be finalized starting with Google Calendar.
+We achieved approximately **100% completion** of the core features. This includes:
+- The desktop application with modern UI fully installable
+- A task list with local JSON storage and Google calendar integration
+- A visual helper that notifies regarding task due dates
+- Settings menu, dark mode, and focus modes functional
+
+Our goals for semester two were **all done**, with the final product coming together as expected.
+
 
 
