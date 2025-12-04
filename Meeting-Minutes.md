@@ -68,3 +68,22 @@ April 2nd
 The team showed a section of the presentation made for class, then gave a demo of the completed work. Integration of the teams parts was complete, and progress aligned with the schedule on Jira.
 
 Client expressed satisfaction and inquired when the next progress update will be. The team responded that we will do some work over the summer, but the majority of the work will be resumed in September, when two new deadlines for features would be provided.
+
+### Client Meeting No. 4:
+September 22nd
+
+The Team informed the client that production on the application would be continuing in full force now that summer had passed.
+
+Established the next deliverable at the end of October and what would be completed.
+
+### Client Meeting No. 5:
+October 29th
+
+Showed the client the October deliverable with features aligning to what was proposed. The client expressed satisfaction.
+
+The team informed the client that the app would be ready by December 2nd when the final deliverable would be provided.
+
+### Client Meeting No. 6:
+December 3rd
+
+The team provided the client with an executable file on December 2nd, and met with the Client on the third to discuss. The client expressed satisfaction with the app in its final state and was happy with the results. Since the clients internet was down, he was calling from a cellphone and was unable to test the online calendar import functions at that time, and promised to inform the team if he found anything wrong.
