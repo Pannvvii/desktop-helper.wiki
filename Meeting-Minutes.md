@@ -1,15 +1,3 @@
-## TA Meetings
-
-### TA Meeting 1:
-January 24th
-
-Described the project to the TA and got the concept approved.
-
-### TA Meeting 2:
-March 2nd
-
-Showed Progress on code. TAs mentioned the code needing to be better commented.
-
 ## Team Meetings
 
 ### Team Meeting 1:
@@ -55,7 +43,7 @@ Met before showing client October deliverable to integrate and start testing.
 ### Team Meeting 8:
 November 1st
 
-Team discussed what the priority was for the final deliverables and what they would contain
+Team discussed what the priority was for the final deliverables and what they would contain.
 
 ### Team Meeting 9:
 November 21st
@@ -70,7 +58,7 @@ Discussed and agreed that the project was in a mostly final state, and resolved 
 ### Team Meeting 11:
 December 4th
 
-Discussed the final project edits and documentation completeness
+Discussed the final project edits and documentation completeness.
 
 ## Client Meetings
 
