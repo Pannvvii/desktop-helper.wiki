@@ -1,5 +1,5 @@
 ## Team Meetings
-
+(for details of each team member's tasks, check our Jira board: https://uottawa-team-k8mh9upz.atlassian.net/jira/software/projects/DTA/list?jql=project%20%3D%20%22DTA%22%20ORDER%20BY%20created%20DESC )
 ### Team Meeting 1:
 January 20th
 
